@@ -122,7 +122,6 @@ Every guide follows the same structure:
 | 06 | [Code Review, Debugging and Refactoring](docs/guides/06-code-review-debugging-refactoring.md) | Reviewing AI-generated code yourself, with the agent as a second reviewer | Self-review recorded on at least two PRs, one refactor PR |
 | 07 | [CI, Security and Quality Gates](docs/guides/07-ci-security-quality-gates.md) | Never letting the agent weaken a check | Green CI with tests, lint and security scan on every PR |
 
-The **Understanding the Model Context Protocol** module is run as a workshop, so it has no guide here, and you don't need to add MCP to HelpDesk Lite.
 
 ---
 
@@ -130,7 +129,6 @@ The **Understanding the Model Context Protocol** module is run as a workshop, so
 
 | Problem | Fix |
 |---------|-----|
-| Can't find the one-time code during login | It's in the terminal, not the browser. Scroll up, or run `gh auth login` again and copy the code before pressing Enter. |
 | `Permission denied` running the script | `chmod +x scripts/seed-backlog.sh` |
 | `missing required scopes [project]` | `gh auth refresh -s project` |
 | Script made a second, table-style project | Your board's name didn't exactly match `HelpDesk Lite backlog`. Delete the extra one (`gh project delete <number> --owner <you>`), rename your board and run the script again. |
