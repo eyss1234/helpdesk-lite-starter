@@ -33,4 +33,4 @@ Agents produce code quickly, and quality gates are what stop a fast mistake reac
 ## Go further
 - Add a coverage threshold, set at a level you can justify.
 - Add static analysis (SAST) or container scanning.
-- See the optional modules *Containerise and Deploy* and *Security for Agentic Systems*.
+- See the optional guides [Containerise and Deploy](../optional/containerise-and-deploy.md) and [Security for Agentic Systems](../optional/security-for-agentic-systems.md).

@@ -4,7 +4,7 @@
 Every later module builds on the choices you make here: your stack, your AI tool and how much freedom you give it. A setup you understand, and that anyone can rebuild from a clean clone, saves you hours later and gives you a strong opening for your demo.
 
 ## What done looks like
-- Your repo is created from the template, and the backlog is on your project board (see the [README](../../README.md)).
+- Your repo is created from the template, and the backlog is on your project board (see the [README](../../../README.md)).
 - Your stack is chosen: language, framework, database and AI tool.
 - Your AI tool is configured and working in the repo, ideally inside a dev container.
 - Your first commit is pushed.
