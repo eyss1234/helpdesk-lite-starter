@@ -155,7 +155,6 @@ Same structure, same approach: tips and guidance, not steps. See [`docs/guides/o
 
 | Problem | Fix |
 |---------|-----|
-| Can't find the one-time code during login | It's in the terminal, not the browser. Scroll up, or run `gh auth login` again and copy the code before pressing Enter. |
 | `Permission denied` running the script | `chmod +x scripts/seed-backlog.sh` |
 | `missing required scopes [project]` | `gh auth refresh -s project` |
 | Script made a second, table-style project | Your board's name didn't exactly match `HelpDesk Lite backlog`. Delete the extra one (`gh project delete <number> --owner <you>`), rename your board and run the script again. |
