@@ -95,6 +95,24 @@ gh pr create --fill --body "Closes #3"
 | `should` (US-12 to US-15) | Do these once the must-haves are done |
 | `could` (US-16 to US-18) | Stretch work, linked to optional modules |
 
+**The backlog is yours to extend.** You're free to add any features you like on top of the 18 stories. Add each one as a story with acceptance criteria first (Issues → New issue → User story), then build it the same way.
+
+---
+
+## Module guides
+
+These guides give tips and high-level guidance for each compulsory module, not step-by-step instructions. How you get there is up to you and your Weapon of Choice.
+
+| # | Module | Guide |
+|---|--------|-------|
+| 01 | Introduction and Setup | [guide](docs/guides/01-introduction-and-setup.md) |
+| 02 | Agentic Development Fundamentals | [guide](docs/guides/02-agentic-development-fundamentals.md) |
+| 03 | Requirements and Design | [guide](docs/guides/03-requirements-and-design.md) |
+| 04 | Building Features with an Agent | [guide](docs/guides/04-building-features-with-an-agent.md) |
+| 05 | Testing and TDD | [guide](docs/guides/05-testing-and-tdd.md) |
+| 06 | Code Review, Debugging and Refactoring | [guide](docs/guides/06-code-review-debugging-refactoring.md) |
+| 07 | CI, Security and Quality Gates | [guide](docs/guides/07-ci-security-quality-gates.md) |
+
 ---
 
 ## Troubleshooting
@@ -113,6 +131,7 @@ gh pr create --fill --body "Closes #3"
 
 ```
 docs/user-stories.md                    user stories with acceptance criteria
+docs/guides/                            tips and guidance for each compulsory module
 scripts/seed-backlog.sh                 loads the stories onto your GitHub board
 .github/ISSUE_TEMPLATE/user-story.yml   form for adding new stories
 ```
