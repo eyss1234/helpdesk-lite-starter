@@ -101,17 +101,28 @@ gh pr create --fill --body "Closes #3"
 
 ## Module guides
 
-These guides give tips and high-level guidance for each compulsory module, not step-by-step instructions. How you get there is up to you and your Weapon of Choice.
+There's one guide for each compulsory module. Each guide covers how that part of software engineering changes when an AI agent writes much of the code. The guides give **tips and high-level guidance, not step-by-step instructions**. How you get there is up to you and your Weapon of Choice.
 
-| # | Module | Guide |
-|---|--------|-------|
-| 01 | Introduction and Setup | [guide](docs/guides/01-introduction-and-setup.md) |
-| 02 | Agentic Development Fundamentals | [guide](docs/guides/02-agentic-development-fundamentals.md) |
-| 03 | Requirements and Design | [guide](docs/guides/03-requirements-and-design.md) |
-| 04 | Building Features with an Agent | [guide](docs/guides/04-building-features-with-an-agent.md) |
-| 05 | Testing and TDD | [guide](docs/guides/05-testing-and-tdd.md) |
-| 06 | Code Review, Debugging and Refactoring | [guide](docs/guides/06-code-review-debugging-refactoring.md) |
-| 07 | CI, Security and Quality Gates | [guide](docs/guides/07-ci-security-quality-gates.md) |
+Every guide follows the same structure:
+- **Why it matters**: the problem the module solves
+- **What done looks like**: what should be in your repo by the end
+- **Key ideas**: the principles to work by
+- **Tips**: practical advice
+- **Watch out for**: common mistakes, especially the agent's
+- **Questions to ask yourself**: self-checks that line up with what the panel looks for
+- **Go further**: ideas if you finish early
+
+| # | Module | Agentic focus | What done looks like |
+|---|--------|---------------|----------------------|
+| 01 | [Introduction and Setup](docs/guides/01-introduction-and-setup.md) | Setting up your AI tool, what it may do without asking, using a dev container as a safe space, starting your AI log | Repo and board created, stack chosen, agent configured, first commit |
+| 02 | [Agentic Development Fundamentals](docs/guides/02-agentic-development-fundamentals.md) | Context files, planning before coding, small tasks, permissions | Agent context file adapted, first AI log entries |
+| 03 | [Requirements and Design](docs/guides/03-requirements-and-design.md) | You design and the agent challenges; the API contract keeps agent code consistent | API contract agreed, ADRs 001–003, first endpoint working |
+| 04 | [Building Features with an Agent](docs/guides/04-building-features-with-an-agent.md) | Plan, build, review the diff; knowing when to take over | Must-have stories merged through small PRs |
+| 05 | [Testing and TDD](docs/guides/05-testing-and-tdd.md) | Tests first, to steer the agent; spotting weak tests written by AI | Tests for every must-have story, all passing |
+| 06 | [Code Review, Debugging and Refactoring](docs/guides/06-code-review-debugging-refactoring.md) | Reviewing AI-generated code yourself, with the agent as a second reviewer | Self-review recorded on at least two PRs, one refactor PR |
+| 07 | [CI, Security and Quality Gates](docs/guides/07-ci-security-quality-gates.md) | Never letting the agent weaken a check | Green CI with tests, lint and security scan on every PR |
+
+The **Understanding the Model Context Protocol** module is run as a workshop, so it has no guide here, and you don't need to add MCP to HelpDesk Lite.
 
 ---
 
