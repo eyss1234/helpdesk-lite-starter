@@ -4,9 +4,12 @@
 Agents are good at writing code and poor at deciding what to build. You start HelpDesk Lite from a spec, not from existing code, so the thinking is yours: breaking stories into tasks, shaping the data and agreeing the API before anything is built. Good design up front is what keeps agent output consistent.
 
 ## What done looks like
-- The API contract is agreed (OpenAPI), covering at least the must-have stories.
-- ADRs 001–003 are recorded, e.g. stack choice, persistence and error format.
+- The draft contract (`docs/openapi.yaml`) is extended to cover at least the must-have stories, and changed wherever you disagree with it.
+- The draft data model (`docs/data-model.md`) is filled in, and its open design questions are answered.
+- ADRs 001–003 are recorded (template: `docs/adr/000-template.md`), e.g. stack choice, persistence and error format.
 - Your first endpoint is working against the contract.
+
+> The drafts are **very incomplete on purpose**. Look for `DESIGN DECISION` and `TODO` comments in the contract, and the "Open design questions" in the data model. Those gaps are where your design work happens.
 
 ## Key ideas
 - **API-first.** The contract is the agreement between your design and the agent's code. Once it exists, "does it match the contract?" is something you can test.

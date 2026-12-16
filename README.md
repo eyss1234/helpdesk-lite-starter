@@ -2,7 +2,7 @@
 
 Starter repo for the **Weapon of Choice: Agentic Software Engineering** course.
 
-HelpDesk Lite is a small support-ticket service. This repo has **docs only and no code**. You build the app in your own Weapon of Choice stack (language, framework, database and AI tool), starting from the user stories in [`docs/user-stories.md`](docs/user-stories.md).
+HelpDesk Lite is a small support-ticket service. This repo has **docs only and no code**. You build the app in your own Weapon of Choice stack (language, framework, database and AI tool), starting from the [product brief](docs/product-brief.md) and the user stories in [`docs/user-stories.md`](docs/user-stories.md). The draft API contract and data model in `docs/` are **very incomplete on purpose**: extending them, and recording your design decisions as ADRs, is part of the course.
 
 ---
 
@@ -122,6 +122,7 @@ Every guide follows the same structure:
 | 06 | [Code Review, Debugging and Refactoring](docs/guides/06-code-review-debugging-refactoring.md) | Reviewing AI-generated code yourself, with the agent as a second reviewer | Self-review recorded on at least two PRs, one refactor PR |
 | 07 | [CI, Security and Quality Gates](docs/guides/07-ci-security-quality-gates.md) | Never letting the agent weaken a check | Green CI with tests, lint and security scan on every PR |
 
+The **Understanding the Model Context Protocol** module is run as a workshop, so it has no guide here, and you don't need to add MCP to HelpDesk Lite.
 
 ---
 
@@ -129,6 +130,7 @@ Every guide follows the same structure:
 
 | Problem | Fix |
 |---------|-----|
+| Can't find the one-time code during login | It's in the terminal, not the browser. Scroll up, or run `gh auth login` again and copy the code before pressing Enter. |
 | `Permission denied` running the script | `chmod +x scripts/seed-backlog.sh` |
 | `missing required scopes [project]` | `gh auth refresh -s project` |
 | Script made a second, table-style project | Your board's name didn't exactly match `HelpDesk Lite backlog`. Delete the extra one (`gh project delete <number> --owner <you>`), rename your board and run the script again. |
@@ -139,8 +141,15 @@ Every guide follows the same structure:
 ## Repo contents
 
 ```
+docs/product-brief.md                   what HelpDesk Lite is, who it's for, MVP scope
 docs/user-stories.md                    user stories with acceptance criteria
+docs/openapi.yaml                       DRAFT API contract – very incomplete, yours to extend
+docs/data-model.md                      DRAFT data model and open design questions
+docs/agent-context-sample.md            sample CLAUDE.md / copilot-instructions.md to adapt
+docs/ai-log.md                          AI log template – keep it up to date
+docs/adr/000-template.md                template for design decisions (ADRs)
 docs/guides/                            tips and guidance for each compulsory module
-scripts/seed-backlog.sh                 loads the stories onto your GitHub board
+.github/pull_request_template.md        PR description and self-review checklist
 .github/ISSUE_TEMPLATE/user-story.yml   form for adding new stories
+scripts/seed-backlog.sh                 loads the stories onto your GitHub board
 ```

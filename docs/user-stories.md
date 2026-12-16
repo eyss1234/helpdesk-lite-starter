@@ -2,7 +2,7 @@
 
 HelpDesk Lite is a small support-ticket service. Requesters raise tickets; support agents pick them up, work them and close them. You build it in your own **Weapon of Choice** stack, so these stories describe behaviour at the API level and don't name a language, framework or database.
 
-Field names, status values and paths below follow the draft OpenAPI contract and data model in `docs/`. If you change the contract in an ADR, update the stories to match.
+Field names, status values and paths below match the **very incomplete** draft contract (`docs/openapi.yaml`) and data model (`docs/data-model.md`). Treat them as a starting point: once you've extended and changed the contract, your contract is the source of truth. Record significant changes as ADRs.
 
 ## How to use this backlog
 
