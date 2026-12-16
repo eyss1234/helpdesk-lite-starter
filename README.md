@@ -95,7 +95,7 @@ gh pr create --web                 # opens the PR form in the browser with the t
 | `should` (US-12 to US-15) | Do these once the must-haves are done |
 | `could` (US-16 to US-18) | Stretch work, linked to optional modules |
 
-**Keep these up to date as you go.** They're what the panel looks at:
+**Keep these up to date as you go.**:
 - [`docs/ai-log.md`](docs/ai-log.md): the moments that matter, such as plans you changed, output you rejected and mistakes you caught.
 - [`docs/adr/`](docs/adr/000-template.md): one short ADR per significant design decision (copy the template).
 - **PR descriptions:** the template fills in automatically. Complete the self-review checklist before you merge.
@@ -129,7 +129,6 @@ Every guide follows the same structure:
 | 06 | [Code Review, Debugging and Refactoring](docs/guides/compulsory/06-code-review-debugging-refactoring.md) | Reviewing AI-generated code yourself, with the agent as a second reviewer | Self-review recorded on at least two PRs, one refactor PR |
 | 07 | [CI, Security and Quality Gates](docs/guides/compulsory/07-ci-security-quality-gates.md) | Never letting the agent weaken a check | Green CI with tests, lint and security scan on every PR |
 
-The **Understanding the Model Context Protocol** module is run as a workshop, so it has no guide here. If you want to build with MCP, choose the optional **Implementing MCP** module below.
 
 ### Optional modules (pick at least 2)
 
