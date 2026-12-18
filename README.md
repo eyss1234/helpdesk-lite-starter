@@ -79,7 +79,7 @@ Then open **⋯ → Workflows** (top right of the project):
 One story per branch, one small PR per story:
 
 ```bash
-gh issue develop 3 --checkout      # creates and checks out a branch linked to issue #3
+gh issue develop 3 --name feature/US-03 --checkout     # creates and checks out a branch linked to issue #3
 # ...write the tests first, then build it with your agent...
 git push -u origin HEAD
 gh pr create --web                 # opens the PR form in the browser with the template; add "Closes #3"
